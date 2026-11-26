@@ -23,7 +23,7 @@ test('Jardel', async () => {
 
 ### 🧪 Sobre mim
 - Mais de **4 anos em TI**: suporte de sistemas (N3) e **QA em sistemas de manufatura** (MES/LES, OEE, rastreabilidade).
-- Antes disso, **10 anos no chão de fábrica** (usinagem e programação CNC). Eu sei como o sistema é usado na linha de produção.
+- Antes disso, **10 anos no chão de fábrica** (usinagem e programação CNC). 
 - No dia a dia: cenários de teste, validação de regras de negócio no **SQL Server**, gestão no **Jira + TestRail** e treinamento de usuários.
 - Agora estou focado em **automação de testes E2E e de API**.
 
